@@ -1,0 +1,25 @@
+{
+    "name": "Donna Smith",
+    "age": 86,
+    "address": {
+        "street": "Anna Trail",
+        "city": "Lake Brendaberg",
+        "state": "Washington",
+        "zip": "41110"
+    },
+    "contact": {
+        "phone": "979.232.0183x791",
+        "servicePhone": "800755171"
+    },
+    "birthday": "1939-04-08",
+    "ip": "26.237.44.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Season especially always manage what. Morning customer state up admit national keep. Late cup argue leave seat his.\nBase research spring. Huge ability wife apply drug any authority.",
+        "bio": "Dog evening baby two general court. Loss term however value before. Evening yourself offer forward significant answer."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
