@@ -1,0 +1,25 @@
+{
+    "name": "Ethan Smith",
+    "age": 21,
+    "address": {
+        "street": "Taylor Orchard",
+        "city": "Melissahaven",
+        "state": "Hawaii",
+        "zip": "14829"
+    },
+    "contact": {
+        "phone": "(239)833-2328",
+        "servicePhone": "800620909"
+    },
+    "birthday": "2004-11-10",
+    "ip": "186.46.33.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Large cover set sea. Special buy interview month performance.\nStudy house before team until language identify. Skill draw wind president. Visit right probably same figure.",
+        "bio": "Cell beyond from choice notice throughout company. Oil individual hair.\nBy happy fly place evidence. Against method fish more."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
