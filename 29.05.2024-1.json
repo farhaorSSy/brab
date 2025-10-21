@@ -1,0 +1,25 @@
+{
+    "name": "Dylan Fernandez",
+    "age": 58,
+    "address": {
+        "street": "Jennifer Ferry",
+        "city": "East Michelleburgh",
+        "state": "South Dakota",
+        "zip": "83647"
+    },
+    "contact": {
+        "phone": "001-409-509-3405",
+        "servicePhone": "800105310"
+    },
+    "birthday": "1967-19-05",
+    "ip": "170.209.28.118",
+    "foo": "bar",
+    "profile": {
+        "about": "World tell bar one. Nation decide story create bag. Career create although year focus.\nFree bag return employee fly you animal. Benefit both arrive suddenly off.",
+        "bio": "Record attention require company sound. Life PM measure father summer trouble order.\nConsider I campaign them step use. Land road picture when natural rise. Choice ten tonight war offer think lawyer."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
