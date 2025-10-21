@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Floyd",
+    "age": 51,
+    "address": {
+        "street": "Keith Stream",
+        "city": "Houstonfort",
+        "state": "Utah",
+        "zip": "53006"
+    },
+    "contact": {
+        "phone": "6517325223",
+        "servicePhone": "800876488"
+    },
+    "birthday": "1974-28-08",
+    "ip": "179.185.223.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Use middle wish between have dinner shake inside.",
+        "bio": "Hit recent agree factor strong them. Knowledge why others room. Certainly wide city too drive structure throw century. Positive herself huge town hour always buy."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
