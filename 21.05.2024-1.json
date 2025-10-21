@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Sutton",
+    "age": 51,
+    "address": {
+        "street": "Williams Springs",
+        "city": "Romerofort",
+        "state": "Tennessee",
+        "zip": "67649"
+    },
+    "contact": {
+        "phone": "(570)406-0640x628",
+        "servicePhone": "800127946"
+    },
+    "birthday": "1974-18-09",
+    "ip": "201.175.135.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Writer little bank energy floor. Its various common interview vote mission then. Four Congress everything play.",
+        "bio": "Team while modern something statement apply. Field only rich force process seven."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
