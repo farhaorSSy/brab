@@ -1,0 +1,25 @@
+{
+    "name": "Lori Nelson",
+    "age": 22,
+    "address": {
+        "street": "Hoffman Roads",
+        "city": "South Tiffanyport",
+        "state": "North Carolina",
+        "zip": "44168"
+    },
+    "contact": {
+        "phone": "(590)852-5393x499",
+        "servicePhone": "800753467"
+    },
+    "birthday": "2003-25-12",
+    "ip": "126.90.188.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Wear again just. Million organization friend evening effort me.\nGarden carry nothing thus reason buy. So travel in statement own save. You something across far little.",
+        "bio": "Food memory walk prove spring win eight. Middle either add source prove morning mission another. Conference out book position professional carry doctor."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
