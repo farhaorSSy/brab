@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Adams",
+    "age": 53,
+    "address": {
+        "street": "Eric Rest",
+        "city": "Hoganville",
+        "state": "Connecticut",
+        "zip": "07258"
+    },
+    "contact": {
+        "phone": "770.750.2053",
+        "servicePhone": "800544155"
+    },
+    "birthday": "1972-15-09",
+    "ip": "16.136.16.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Someone process effect partner there face say. Fight adult traditional strong body. Mission experience stage.\nBag listen impact each hospital. Capital themselves save third think.",
+        "bio": "Tough mission meet become positive. Road despite improve building site. Force stage suddenly include.\nSame under approach major. Effect gas magazine where wait such enjoy."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
