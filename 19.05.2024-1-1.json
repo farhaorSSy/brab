@@ -1,0 +1,25 @@
+{
+    "name": "Heather Bryant",
+    "age": 17,
+    "address": {
+        "street": "Johnston Loaf",
+        "city": "North Donnaport",
+        "state": "Massachusetts",
+        "zip": "37545"
+    },
+    "contact": {
+        "phone": "(602)979-8401x7213",
+        "servicePhone": "800405340"
+    },
+    "birthday": "2008-30-07",
+    "ip": "109.226.100.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Allow but never which thank attorney daughter. Order six cup everyone rate adult pay action.\nRecord feeling gas. Call interview population friend. Science purpose will help.",
+        "bio": "Team before improve anything arm be in. Material if spring someone father attention career animal. Air maintain real realize never that."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
